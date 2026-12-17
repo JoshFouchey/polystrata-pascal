@@ -8,6 +8,9 @@ changes until you change that tag. Rolling back is changing it back.
 - Re-read docs/OLDER_GPUS.md (Pascal notes) and docs/models/qwen4.md (new flags, file changes).
 - The weekly `:edge` build tells you whether `main` still compiles for sm_60
   (a failed Monday run = don't upgrade yet).
+- The Monday build also moves `:latest` to PolyStrata's current `main`. If the compose file
+  uses `:latest`, `docker compose pull` picks that up; if it pins a `:<short-sha>` tag,
+  nothing changes until you edit the tag.
 
 ## 2. Build a candidate (doesn't touch :latest)
 GitHub → Actions → "build PolyStrata for Pascal" → Run workflow:

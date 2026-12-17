@@ -38,7 +38,7 @@ jobs:
           SHORT=$(git -C polystrata rev-parse --short HEAD)
           TAGS="$IMG:$SHORT"
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            TAGS="$TAGS,$IMG:edge"
+            TAGS="$TAGS,$IMG:edge,$IMG:latest"
           elif [ "${{ inputs.promote }}" = "true" ]; then
             TAGS="$TAGS,$IMG:latest"
           fi
