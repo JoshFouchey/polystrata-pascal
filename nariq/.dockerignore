@@ -1,0 +1,4 @@
+src/.git
+src/**/build-*
+src/**/.venv
+src/**/__pycache__
